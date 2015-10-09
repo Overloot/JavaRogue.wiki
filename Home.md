@@ -1,6 +1,6 @@
-Welcome to the JavaRogue wiki!
+1. Welcome to the JavaRogue wiki!
 
-To control char use that keys:
+To control use that keys:
 arrows, qezc - walking
 O / C - open \ close the doors
 B / G - down \ climb stairs
