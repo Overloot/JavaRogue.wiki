@@ -14,6 +14,7 @@ To control use that keys:
 * i - to inspect the inventory, enter - see item
 * ESC - exit from the game
 
+для управления используйте клавиши:
 * стрелки, qezc - ходьба
 * O/С - открыть\закрыть двери
 * B/G - спуститься\подняться по лестнице
