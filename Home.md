@@ -1,4 +1,4 @@
-1. Welcome to the JavaRogue wiki!
+Welcome to the JavaRogue wiki!
 
 To control use that keys:
 * arrows, qezc - walking
